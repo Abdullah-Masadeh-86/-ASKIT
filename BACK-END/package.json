@@ -1,0 +1,20 @@
+{
+  "name": "my-backend-project",
+  "version": "1.0.0",
+  "description": "Backend for my project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "fuse.js": "^7.1.0",
+    "mongoose": "^6.0.0",
+    "natural": "^8.0.1",
+    "node-nlp": "^3.10.2",
+    "path": "^0.12.7",
+    "string-similarity": "^4.0.4",
+    "xlsx": "^0.17.0"
+  }
+}

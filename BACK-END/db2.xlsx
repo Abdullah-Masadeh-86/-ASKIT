@@ -1,0 +1,36 @@
+Course Code,Course Name (AR),Prerequisite,Description
+CS111,برمجه بلغة مختارة,None,Introduces students to the fundamentals of programming using a high-level language. Focuses on structured programming and problem-solving techniques.
+CS111L,مختبر البرمجة بلغة مختارة,CS111 (corequisite),A hands-on lab course that reinforces programming basics with weekly exercises and small projects.
+CS210,البرمجة الكينونية,CS111,Covers object-oriented programming principles such as classes, objects, encapsulation, inheritance, and polymorphism.
+CS210L,مختبر البرمجة الكينونية,CS210 (corequisite),Reinforces object-oriented concepts through hands-on programming assignments and mini projects.
+CS310,برمجة متقدمة,CS210,Explores recursion, file I/O, advanced data structures, and GUI application development.
+CS130,أساسيات نظم التشغيل,None,Provides a foundational overview of OS components such as processes, memory, file systems, and scheduling.
+CS331,نظم التشغيل,CS130, CS210,Deepens understanding of operating systems, covering concurrency, memory management, threads, and I/O systems.
+CS220,تصميم منطق الحاسوب,None,Introduces digital logic including Boolean algebra, combinational and sequential circuit design.
+CS225,مختبر معمارية الحاسوب,CS220 (corequisite),Lab course focusing on simulation and design of digital circuits using logic design tools.
+CS250,مختبر هيكلية الحاسوب,CS111,Teaches fundamental data structures such as arrays, linked lists, stacks, queues, trees, and graphs.
+CS351,تحليل وتصميم الخوارزميات,CS250,Teaches algorithmic design paradigms like divide and conquer, greedy algorithms, and dynamic programming. Emphasizes time and space complexity analysis.
+CS453,حل المشكلات,CS351,Focuses on developing efficient problem-solving techniques. Students practice algorithm design through case studies and programming contests.
+CS142,هياكل متقطعه,None,Introduces mathematical foundations for computing including logic, set theory, relations, functions, and graphs.
+CS342,النظرية الاحتسابية,CS142,Examines what problems can or cannot be solved using computation. Includes Turing machines, undecidability, and formal languages.
+CIS120,مقدمة في نضم المعلومات,None,Explores how information systems support business operations and decision making. Introduces system components and types of systems.
+CIS240,مدخل الى هندسة البرمجيات,CS210,Covers software lifecycle phases such as analysis, design, development, testing, and maintenance, with a focus on software quality and project management.
+CIS260,نظم قواعد البيانات,CS111,Introduces relational database concepts, SQL, ER modeling, normalization, indexing, and transaction processing.
+CIS342,تحليل وتصميم النظم,CIS260,Teaches methods for analyzing system requirements and designing structured system models using UML and DFDs.
+CS332,تراسل البيانات والشبكات,CS250,Explains fundamentals of computer networking including OSI model, TCP/IP protocols, addressing, switching, and routing.
+CS332L,مختبر تراسل البيانات والشبكات,CS332 (corequisite),Practical course to build and troubleshoot networks using tools like Cisco Packet Tracer and Wireshark.
+CS360,الشبكات اللاسلكية,CS332,Covers wireless communication fundamentals, mobile and sensor networks, Wi-Fi technologies, and security considerations for wireless systems.
+CYS230,مبادئ الأمن السيبراني,CS250,Introduces basic concepts of cybersecurity including cryptography, network security, threat detection, and ethical hacking.
+CS376,الذكاء الاصطناعي,CS351,Introduces AI principles such as search algorithms, logic-based reasoning, expert systems, and machine learning basics.
+CS380,الرسم بالحاسوب,CS250,Covers the fundamentals of computer graphics including 2D/3D rendering, transformations, and geometric modeling.
+CS281,نظم الوسائط المتعددة,CS250,Teaches multimedia formats, compression techniques, and real-time streaming. Focus on audio, video, and interactive systems.
+BIT381,تطوير تطبيقات الانترنت (1),CS210,Focuses on front-end web development using HTML, CSS, JavaScript, and basic client-server communication.
+BIT481,تطوير تطبيقات الانترنت (2),BIT381,Advanced web development including backend programming, databases, and web APIs. Emphasis on full-stack applications.
+CIS382,الحوسبة السحابية,CS332,Introduces cloud platforms, virtualization, distributed computing, and service models like IaaS, PaaS, and SaaS.
+CS411,برمجة تطبيقات الهواتف الذكية,CS310,Covers development of mobile applications with a focus on Android. Includes UI/UX design, data storage, and sensor integration.
+CS432,معمارية الحاسوب,CS220,Studies computer system organization and architecture including instruction sets, pipelining, memory hierarchy, and control units.
+CS492,موضوعات خاصة,Department Approval,Covers emerging or advanced topics not included in the standard curriculum. Content may vary each semester depending on current trends in computing.
+CS499A,مشروع التخرج 1,Final Year Standing,First phase of the senior project where students select a topic, conduct research, write proposals, and begin system design and planning.
+CS499B,مشروع التخرج 2,CS499B,Second and final phase of the graduation project involving system implementation, testing, documentation, and presentation.
+BIT221,الجوانب القانونية في تكنولوجيا المعلومات,None,Introduces legal and ethical issues in IT including intellectual property, cybersecurity laws, privacy, and professional conduct.
+BIT222,ريادة الأعمال في تكنولوجيا المعلومات,None,Encourages entrepreneurial thinking and teaches how to develop business plans and startups in the IT field. Includes case studies and pitching techniques.
